@@ -1,0 +1,62 @@
+build
+build_cpp/
+*.egg
+*.egg-info
+dist
+*.pyc
+*.pyd
+*.so
+.tox
+bazel-*
+img
+imgs
+pylint
+.coverage*
+profiling.svg
+CMakeFiles
+cmake_install.cmake
+log
+htmlcov
+_build
+*.a
+Makefile
+__pycache__
+pybind11/
+.DS_Store
+
+# Virtual environments
+fpie-env/
+venv/
+.venv/
+env/
+
+# Generated benchmark output images (individual frames)
+bench_testA_gcc_*.png
+bench_testA_rbgs_*.png
+bench_testB_gcc_*.png
+bench_testB_rbgs_*.png
+grid_gridA_*_gcc.png
+grid_gridA_*_rbgs.png
+grid_gridB_*_gcc.png
+grid_gridB_*_rbgs.png
+
+# Intermediate debug/scratch outputs
+result_gcc.png
+result_openmp.png
+result_numpy.png
+result_numpy-rbgs.png
+result_rbgs.png
+result_numpy_test.png
+output_naive_copypaste.png
+output_numpy_blend.png
+output_correctness_*.png
+comparison.png
+test_mask.png
+convergence_data.json
+
+# Windows compiled DLLs (runtime deps copied into fpie/)
+fpie/*.dll
+
+# IDE
+.vscode/
+.idea/
